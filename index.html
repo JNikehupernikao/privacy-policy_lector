@@ -2,46 +2,95 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Política de Privacidad - Lector de Video Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politica de Privacidad - Lector de Video Natural Pro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.7;
+            color: #333;
+        }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #dc3545; padding-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-size: 0.95em; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .no-item { color: #c00; }
+        p { margin-bottom: 12px; }
+        a { color: #dc3545; }
+        .highlight {
+            background: #fff8f8;
+            border-left: 4px solid #dc3545;
+            padding: 10px 16px;
+            margin: 16px 0;
+            border-radius: 0 6px 6px 0;
+        }
+    </style>
 </head>
 <body>
-    <h1>Política de Privacidad - Lector de Video Natural Pro</h1>
-    <p><strong>Última actualización:</strong> <span id="date"></span></p>
-    
-    <h2>1. Información que recopilamos</h2>
-    <p>NO recopilamos información personal identificable. La extensión funciona completamente en tu dispositivo.</p>
-    
-    <h2>2. Datos almacenados localmente</h2>
+
+    <h1>Politica de Privacidad �X Lector de Video Natural Pro</h1>
+
+    <p><strong>Version de la extension:</strong> 4.1.3</p>
+    <p><strong>Ultima actualizacion:</strong> 18 de marzo de 2026</p>
+
+    <div class="highlight">
+        <strong>Resumen:</strong> Esta extension no recopila, no transmite y no comparte
+        ningun dato personal. Todo funciona localmente en tu dispositivo.
+        No existe ningun servidor propio asociado a esta extension.
+    </div>
+
+    <h2>1. Descripcion de la extension</h2>
+    <p>
+        <em>Lector de Video Natural Pro</em> es una extension para Google Chrome que permite
+        escuchar en voz alta las transcripciones y subtitulos de videos de YouTube,
+        con control de velocidad, voz y posicion de lectura. Es una herramienta de
+        accesibilidad que opera completamente en el dispositivo del usuario.
+    </p>
+    <p>
+        La extension <strong>no posee servidores propios</strong>, no realiza peticiones
+        a servicios externos propios y no transmite ningun dato fuera del navegador.
+        La unica excepcion posible es el uso de voces TTS del sistema operativo que
+        operen en la nube (detallado en la seccion 5), proceso sobre el cual esta
+        extension no tiene control ni intervencion.
+    </p>
+
+    <h2>2. Datos que NO recopilamos</h2>
     <ul>
-        <li>Preferencias de configuración (velocidad, volumen, idioma)</li>
-        <li>Estado de la suscripción PRO (ExtensionPay)</li>
-        <li>Última posición de lectura</li>
+        <li class="no-item">? Historial de navegacion</li>
+        <li class="no-item">? Informacion personal (nombre, correo electronico, contrasenas, etc.)</li>
+        <li class="no-item">? Datos de videos vistos o reproducidos</li>
+        <li class="no-item">? Cookies ni identificadores de seguimiento</li>
+        <li class="no-item">? Direccion IP ni datos de red</li>
+        <li class="no-item">? Identificadores de usuario o de dispositivo</li>
+        <li class="no-item">? Contenido de las transcripciones leidas</li>
     </ul>
-    <p><em>Todos estos datos se almacenan localmente en chrome.storage.local y nunca salen de tu dispositivo.</em></p>
-    
-    <h2>3. Permisos utilizados</h2>
+
+    <h2>3. Datos almacenados localmente</h2>
+    <p>
+        Los unicos datos que la extension guarda lo hacen en
+        <code>chrome.storage.local</code>, exclusivamente en tu dispositivo.
+        Nunca se sincronizan con servidores externos:
+    </p>
     <ul>
-        <li><strong>activeTab:</strong> Para acceder a la pestaña activa de YouTube</li>
-        <li><strong>scripting:</strong> Para leer transcripciones y subtítulos</li>
-        <li><strong>storage:</strong> Para guardar preferencias localmente</li>
-        <li><strong>tabs:</strong> Para gestionar la lectura entre pestañas</li>
-        <li><strong>browsingData:</strong> Solo para la función "Borrar Cache"</li>
+        <li>Preferencias de configuracion: velocidad de lectura, nivel de volumen, voz seleccionada e idioma</li>
+        <li>Ultima posicion de lectura en la transcripcion</li>
+        <li>Estado de activacion de la extension (activa / inactiva)</li>
+        <li>Opciones de sincronizacion y fuente de lectura seleccionada</li>
     </ul>
-    
-    <h2>4. Datos que NO recopilamos</h2>
+    <p>
+        El usuario puede eliminar todos estos datos en cualquier momento desde
+        <em>chrome://extensions</em> �� Lector de Video Natural Pro �� "Borrar datos",
+        o desinstalando la extension, lo que elimina todos los datos locales automaticamente.
+    </p>
+
+    <h2>4. Permisos utilizados y su justificacion</h2>
     <ul>
-        <li>❌ Historial de navegación</li>
-        <li>❌ Información personal</li>
-        <li>❌ Datos de reproducción de videos</li>
-        <li>❌ Cookies de terceros</li>
-    </ul>
-    
-    <h2>5. Compartir datos con terceros</h2>
-    <p><strong>No compartimos, vendemos ni transmitimos ningún dato a terceros.</strong></p>
-    <p>ExtensionPay solo verifica el estado de pago, no recibe datos de uso de la extensión.</p>
-    
-    <h2>6. Contacto</h2>
-    <p>Email: hupernikao.hupernikao@gmail.com</p>
-</body>
-<script>document.getElementById('date').textContent = new Date().toLocaleDateString('es-ES');</script>
-</html>
+        <li>
+            <strong>activeTab:</strong> Accede unicamente a la pestana activa de YouTube
+            cuando el usuario activa la extension de forma explicita. No se accede a
+            ninguna otra pestana ni a ningun otro sitio web.
+        </li>
